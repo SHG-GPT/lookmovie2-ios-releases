@@ -18,6 +18,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.5.13",
+          "buildVersion": "1",
+          "date": "2026-12-30",
+          "localizedDescription": "LM Offline Client 1.5.13 release.",
+          "downloadURL": "https://github.com/SHG-GPT/lookmovie2-ios-releases/releases/download/v1.5.13/LMOffline-1.5.13.ipa",
+          "size": 1011689,
+          "sha256": "2856f15f4e4f36b8042921e2b03e6c8d7306cbe63cf0187ecb53dfe9f5c34de0",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.12",
           "buildVersion": "1",
           "date": "2026-12-30",
